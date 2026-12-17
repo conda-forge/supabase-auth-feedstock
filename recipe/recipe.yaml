@@ -1,6 +1,6 @@
 context:
   name: supabase-auth
-  version: "2.34.2"
+  version: "2.34.3"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/supabase_auth/supabase_auth-${{ version }}.tar.gz
-  sha256: b2404554ccf25fb18e3acb008d40a3c9b3526068cb9b44fe32e23cc003e06000
+  sha256: 2a9f5ca10eba8954c33eef4b9778e9454c0f55f4aec4697089b975fac3765161
 
 build:
   number: 0
